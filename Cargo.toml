@@ -1,0 +1,15 @@
+[package]
+name = "dev-sweep"
+version = "0.1.0"
+edition = "2021"
+description = "Fast synchronous CLI tool to find and safely clean heavy JS/TS build and dependency directories"
+license = "MIT"
+
+[dependencies]
+clap = { version = "=4.5.23", features = ["derive"] }
+walkdir = "2.5"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+rayon = "1.10"
+dialoguer = { version = "0.11", default-features = false }
+console = "0.15"
